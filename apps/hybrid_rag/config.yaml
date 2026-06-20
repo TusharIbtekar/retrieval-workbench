@@ -1,0 +1,7 @@
+models:
+  embedding_model: all-MiniLM-L6-v2
+  llm_model: claude-sonnet-4-20250514
+
+chunk_size: 512
+chunk_overlap: 50
+top_k: 5
