@@ -1,0 +1,13 @@
+models:
+  embedding_model: all-MiniLM-L6-v2
+  reranker_model: cross-encoder/ms-marco-MiniLM-L-12-v2
+  llm_model: claude-sonnet-4-20250514
+
+chunk_size: 512
+chunk_overlap: 50
+top_k: 5
+
+# Advanced RAG knobs
+multi_query_count: 3
+rerank_fetch_k: 20
+compression_enabled: true
